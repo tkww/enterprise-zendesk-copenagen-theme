@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: enterprise-zendesk-copenagen-theme
+  annotations:
+    github.com/project-slug: tkww/enterprise-zendesk-copenagen-theme
+    contact/zone: enterprise
+spec:
+  type: other
+  lifecycle: production
+  owner: enterprise
